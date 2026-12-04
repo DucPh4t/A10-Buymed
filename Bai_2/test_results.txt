@@ -1,0 +1,11 @@
+test_handles_empty_batch_and_non_order_items (test_checkout_v1.CheckoutV1Tests.test_handles_empty_batch_and_non_order_items) ... ok
+test_invalid_order_fields_do_not_stop_other_orders (test_checkout_v1.CheckoutV1Tests.test_invalid_order_fields_do_not_stop_other_orders) ... ok
+test_oversized_json_integer_does_not_abort_batch (test_checkout_v1.CheckoutV1Tests.test_oversized_json_integer_does_not_abort_batch) ... ok
+test_reads_provided_sample_from_file (test_checkout_v1.CheckoutV1Tests.test_reads_provided_sample_from_file) ... ok
+test_rejects_invalid_batch_json (test_checkout_v1.CheckoutV1Tests.test_rejects_invalid_batch_json) ... ok
+test_subtotal_boundaries_rounding_and_cap (test_checkout_v1.CheckoutV1Tests.test_subtotal_boundaries_rounding_and_cap) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.281s
+
+OK

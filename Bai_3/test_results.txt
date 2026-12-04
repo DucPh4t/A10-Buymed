@@ -1,0 +1,9 @@
+test_discount_uses_eligible_and_shipping_uses_full_subtotal (test_checkout_v2.CheckoutV2Tests.test_discount_uses_eligible_and_shipping_uses_full_subtotal) ... ok
+test_eligible_equal_to_subtotal_matches_complete_v1_output (test_checkout_v2.CheckoutV2Tests.test_eligible_equal_to_subtotal_matches_complete_v1_output) ... ok
+test_invalid_items_preserve_ids_and_do_not_stop_batch (test_checkout_v2.CheckoutV2Tests.test_invalid_items_preserve_ids_and_do_not_stop_batch) ... ok
+test_reads_provided_v2_sample_from_file (test_checkout_v2.CheckoutV2Tests.test_reads_provided_v2_sample_from_file) ... ok
+
+----------------------------------------------------------------------
+Ran 4 tests in 0.152s
+
+OK

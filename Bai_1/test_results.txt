@@ -1,0 +1,8 @@
+test_reconciles_provided_data_with_default_cli (test_reconcile_orders.ReconcileOrdersTests.test_reconciles_provided_data_with_default_cli) ... ok
+test_reports_malformed_amount_before_writing_outputs (test_reconcile_orders.ReconcileOrdersTests.test_reports_malformed_amount_before_writing_outputs) ... ok
+test_uses_first_occurrence_and_reason_priority (test_reconcile_orders.ReconcileOrdersTests.test_uses_first_occurrence_and_reason_priority) ... ok
+
+----------------------------------------------------------------------
+Ran 3 tests in 0.115s
+
+OK
